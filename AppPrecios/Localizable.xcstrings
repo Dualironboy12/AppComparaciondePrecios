@@ -1,0 +1,267 @@
+{
+  "sourceLanguage" : "es",
+  "strings" : {
+    "%@ sale en %@, pero está más lejos." : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ sale en %2$@, pero está más lejos."
+          }
+        }
+      }
+    },
+    "%@, %@ pesos" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, %2$@ pesos"
+          }
+        }
+      }
+    },
+    "%@, %@ por %@" : {
+      "localizations" : {
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, %2$@ por %3$@"
+          }
+        }
+      }
+    },
+    "%lld productos" : {
+
+    },
+    "Abre la cámara para fotografiar un ticket." : {
+
+    },
+    "Abre tus fotos para leer un ticket." : {
+
+    },
+    "Aceptar" : {
+
+    },
+    "Agrega al menos un producto con cantidad." : {
+
+    },
+    "Agrega productos o escanea un ticket de esa tienda." : {
+
+    },
+    "Agrega productos para calcular el total." : {
+
+    },
+    "Agrega productos para ver el total en la tienda más cercana." : {
+
+    },
+    "Agregar a la lista" : {
+
+    },
+    "Agregar producto" : {
+
+    },
+    "Agregar productos" : {
+
+    },
+    "Apple Intelligence está apagado. Se usó la lectura por reglas." : {
+
+    },
+    "Apple Intelligence está ocupado. Se usó la lectura por reglas." : {
+
+    },
+    "Apple Intelligence no admite este idioma. Se usó la lectura por reglas." : {
+
+    },
+    "Buscar producto" : {
+
+    },
+    "Cancelar" : {
+
+    },
+    "Cantidad %@" : {
+
+    },
+    "Cantidad %lld" : {
+
+    },
+    "Cantidad de %@" : {
+
+    },
+    "Descuento" : {
+
+    },
+    "El modelo de Apple Intelligence aún no está listo. Se usó la lectura por reglas." : {
+
+    },
+    "Elegir foto" : {
+
+    },
+    "Elige una tienda guardada o registra una nueva." : {
+
+    },
+    "Escanea un ticket o usa el ejemplo para guardar el primero." : {
+
+    },
+    "Escanear" : {
+
+    },
+    "Escanear con cámara" : {
+
+    },
+    "Escribe el nombre de la tienda." : {
+
+    },
+    "Este dispositivo no puede usar Apple Intelligence. Se usó la lectura por reglas." : {
+
+    },
+    "Falta: %@" : {
+
+    },
+    "Fecha" : {
+
+    },
+    "Foto del ticket" : {
+
+    },
+    "Guarda el ticket en este dispositivo y actualiza los precios de la tienda." : {
+
+    },
+    "Guardar" : {
+
+    },
+    "Importe %@" : {
+
+    },
+    "IVA" : {
+
+    },
+    "La foto se queda en este dispositivo. Revisa los datos antes de guardar." : {
+
+    },
+    "Lectura por reglas, sin Apple Intelligence." : {
+
+    },
+    "Lectura por reglas. Revisa tienda, productos, total e IVA." : {
+
+    },
+    "Leyendo ticket" : {
+
+    },
+    "Lista" : {
+
+    },
+    "Lista vacía" : {
+
+    },
+    "Mapa de tiendas" : {
+
+    },
+    "No se leyó texto en la foto. Escribe los productos antes de guardar." : {
+
+    },
+    "No se pudo abrir esa foto." : {
+
+    },
+    "No se pudo guardar" : {
+
+    },
+    "No se pudo leer la foto" : {
+
+    },
+    "No se pudo usar Apple Intelligence. Se usó la lectura por reglas." : {
+
+    },
+    "Nombre de la tienda nueva" : {
+
+    },
+    "Nueva tienda" : {
+
+    },
+    "Para tu lista, la tienda más cercana con cobertura es %@." : {
+
+    },
+    "Productos" : {
+
+    },
+    "Propuesto con Apple Intelligence. Revisa los montos antes de guardar." : {
+
+    },
+    "Prueba con otro nombre." : {
+
+    },
+    "Quitar" : {
+
+    },
+    "Quitar %@" : {
+
+    },
+    "Referencia: %@" : {
+
+    },
+    "Revisar ticket" : {
+
+    },
+    "Seleccionar %@" : {
+
+    },
+    "Sin acceso a tu ubicación. Elige una tienda como referencia o usa el punto aproximado de Reforma." : {
+
+    },
+    "Sin coincidencias" : {
+
+    },
+    "Sin precios suficientes" : {
+
+    },
+    "Sin tickets" : {
+
+    },
+    "Texto leído" : {
+
+    },
+    "Ticket" : {
+
+    },
+    "Ticket no disponible" : {
+
+    },
+    "Tickets" : {
+
+    },
+    "Tienda" : {
+
+    },
+    "Tiendas" : {
+
+    },
+    "Total del ticket" : {
+
+    },
+    "Tú" : {
+
+    },
+    "Tu lista" : {
+
+    },
+    "Tu ubicación" : {
+
+    },
+    "Ubicación aproximada en Reforma" : {
+
+    },
+    "Usar %@ como referencia de ubicación" : {
+
+    },
+    "Usar como referencia" : {
+
+    },
+    "Usar ticket de ejemplo" : {
+
+    },
+    "Volver a mi ubicación" : {
+
+    }
+  },
+  "version" : "1.1"
+}

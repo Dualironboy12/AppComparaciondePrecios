@@ -1,0 +1,56 @@
+{
+  "reference": {
+    "name": "Reforma",
+    "latitude": 19.426,
+    "longitude": -99.18
+  },
+  "stores": [
+    {
+      "name": "Tienda Express",
+      "address": "Av. Reforma 222, Juárez, Ciudad de México",
+      "latitude": 19.428,
+      "longitude": -99.182
+    },
+    {
+      "name": "Super Norte",
+      "address": "Av. Presidente Masaryk 100, Polanco, Ciudad de México",
+      "latitude": 19.436,
+      "longitude": -99.19
+    },
+    {
+      "name": "Abarrotes Sur",
+      "address": "Av. México 50, Coyoacán, Ciudad de México",
+      "latitude": 19.35,
+      "longitude": -99.162
+    }
+  ],
+  "prices": [
+    { "store": "Super Norte", "product": "Leche entera 1 L", "unitPrice": "28.50" },
+    { "store": "Super Norte", "product": "Huevo 12 pz", "unitPrice": "52.00" },
+    { "store": "Super Norte", "product": "Tortilla de maíz 1 kg", "unitPrice": "24.00" },
+    { "store": "Super Norte", "product": "Jitomate 1 kg", "unitPrice": "36.00" },
+    { "store": "Super Norte", "product": "Arroz 1 kg", "unitPrice": "32.00" },
+    { "store": "Super Norte", "product": "Frijol 1 kg", "unitPrice": "40.00" },
+    { "store": "Super Norte", "product": "Aceite 1 L", "unitPrice": "48.00" },
+    { "store": "Super Norte", "product": "Pan de caja", "unitPrice": "42.00" },
+    { "store": "Abarrotes Sur", "product": "Leche entera 1 L", "unitPrice": "24.00" },
+    { "store": "Abarrotes Sur", "product": "Huevo 12 pz", "unitPrice": "45.00" },
+    { "store": "Abarrotes Sur", "product": "Tortilla de maíz 1 kg", "unitPrice": "20.00" },
+    { "store": "Abarrotes Sur", "product": "Jitomate 1 kg", "unitPrice": "28.00" },
+    { "store": "Abarrotes Sur", "product": "Arroz 1 kg", "unitPrice": "29.00" },
+    { "store": "Abarrotes Sur", "product": "Frijol 1 kg", "unitPrice": "36.00" },
+    { "store": "Abarrotes Sur", "product": "Aceite 1 L", "unitPrice": "44.00" },
+    { "store": "Abarrotes Sur", "product": "Pan de caja", "unitPrice": "39.00" },
+    { "store": "Tienda Express", "product": "Leche entera 1 L", "unitPrice": "27.00" },
+    { "store": "Tienda Express", "product": "Huevo 12 pz", "unitPrice": "50.00" },
+    { "store": "Tienda Express", "product": "Tortilla de maíz 1 kg", "unitPrice": "23.00" },
+    { "store": "Tienda Express", "product": "Arroz 1 kg", "unitPrice": "31.00" },
+    { "store": "Tienda Express", "product": "Aceite 1 L", "unitPrice": "46.00" }
+  ],
+  "shoppingList": [
+    { "product": "Leche entera 1 L", "quantity": "1" },
+    { "product": "Huevo 12 pz", "quantity": "1" },
+    { "product": "Tortilla de maíz 1 kg", "quantity": "1" },
+    { "product": "Jitomate 1 kg", "quantity": "1" }
+  ]
+}
