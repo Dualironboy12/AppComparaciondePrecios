@@ -1,4 +1,4 @@
-mimport SwiftData
+import SwiftData
 import SwiftUI
 
 struct ContentView: View {

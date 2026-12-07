@@ -157,3 +157,13 @@ No copies skills a `~/.cursor/skills-cursor/`. Esa ruta es interna de Cursor.
 - **cloudkit** y **authentication**: sincronizar entre personas es un paso de producción, descrito en el README. No las actives en este esquema.
 - **coreml**: no hay un modelo entrenado de tickets. No conviertas ni empaquetes uno para este corte.
 - **swiftui-animation**, **swiftui-performance**, **swiftlint**: no forman parte de este corte. Úsalas solo si una interacción concreta o un cuelgue lo piden.
+
+## Delegación con Local Agent Hub (LAH)
+
+AppPrecios puede ejecutarse como repo registrado en LAH (MCP `user-lah` o `python -m lah.cli`).
+
+- **Cuándo**: cambios acotados (p. ej. una vista) con `allowed_paths` estrechos y criterios de aceptación claros. Las instrucciones deben ser **quirúrgicas** (qué no borrar: Stepper, helpers, etc.).
+- **Cómo**: el planificador (Cursor) escribe la tarea; LAH prepara worktree, inyecta contexto (AGENTS + Context7), elige `qwen2.5-coder:14b` para un solo `.swift`, valida truncación/build/tests. Revisa el diff del worktree antes de integrar.
+- **Cuándo no**: secretos, push/merge, refactors amplios, o cambios que un modelo local ya truncó o rompió el archivo — corrige a mano o con el agente de Cursor.
+- Las mismas reglas de este `AGENTS.md` aplican a los ejecutores locales: MV, español en UI, sin CloudKit en este alcance.
+- Skill de delegación: lee `lah-delegate` (personal `~/.cursor/skills/lah-delegate` o la copia en el repo LAH `.cursor/skills/lah-delegate`).

@@ -29,15 +29,27 @@ struct ShoppingListView: View {
                 } else {
                     ForEach(sortedItems) { item in
                         if let product = item.product {
-                            Stepper(value: quantityBinding(item), in: 1...99) {
-                                VStack(alignment: .leading) {
-                                    Text(product.name)
-                                    Text("Cantidad \(item.quantity)")
-                                        .font(.subheadline)
-                                        .foregroundStyle(.secondary)
+                            HStack {
+                                Stepper(value: quantityBinding(item), in: 1...99) {
+                                    VStack(alignment: .leading) {
+                                        Text(product.name)
+                                        Text("Cantidad \(item.quantity)")
+                                            .font(.subheadline)
+                                            .foregroundStyle(.secondary)
+                                    }
                                 }
+                                .accessibilityLabel(product.name)
+                                
+                                Button {
+                                    modelContext.delete(item)
+                                } label: {
+                                    Image(systemName: "trash")
+                                        .foregroundColor(.red)
+                                }
+                                .buttonStyle(.borderless)
+                                .accessibilityLabel("Eliminar \(product.name)")
+                                .accessibilityIdentifier("list.item.remove")
                             }
-                            .accessibilityLabel(product.name)
                         }
                     }
                     .onDelete(perform: delete)
