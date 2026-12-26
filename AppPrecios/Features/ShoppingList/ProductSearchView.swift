@@ -11,16 +11,24 @@ struct ProductSearchView: View {
     @State private var quantities: [PersistentIdentifier: Int] = [:]
 
     var body: some View {
-        Group {
-            if filteredProducts.isEmpty {
-                ContentUnavailableView(
-                    "Sin coincidencias",
-                    systemImage: "magnifyingglass",
-                    description: Text("Prueba con otro nombre.")
-                )
-            } else {
-                List(filteredProducts) { product in
-                    productRow(product)
+        VStack(spacing: 0) {
+            TextField("Buscar por nombre", text: $search)
+                .textFieldStyle(.roundedBorder)
+                .padding(.horizontal)
+                .padding(.vertical, 8)
+                .accessibilityLabel("Buscar por nombre")
+
+            Group {
+                if filteredProducts.isEmpty {
+                    ContentUnavailableView(
+                        "Sin coincidencias",
+                        systemImage: "magnifyingglass",
+                        description: Text("Prueba con otro nombre.")
+                    )
+                } else {
+                    List(filteredProducts) { product in
+                        productRow(product)
+                    }
                 }
             }
         }
@@ -61,9 +69,7 @@ struct ProductSearchView: View {
     }
 
     private var filteredProducts: [Product] {
-        let query = ProductName.normalized(search)
-        guard !query.isEmpty else { return products }
-        return products.filter { $0.normalizedName.contains(query) }
+        ProductName.filterProducts(products: products, query: search)
     }
 
     private func toggle(_ product: Product) {

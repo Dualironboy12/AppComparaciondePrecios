@@ -8,6 +8,13 @@ nonisolated enum ProductName {
         let lowered = folded.lowercased(with: Locale(identifier: "es_MX"))
         return lowered.split(whereSeparator: \.isWhitespace).joined(separator: " ")
     }
+
+    /// Filtra productos por nombre usando la misma normalización que el catálogo.
+    static func filterProducts(products: [Product], query: String) -> [Product] {
+        let normalizedQuery = normalized(query)
+        guard !normalizedQuery.isEmpty else { return products }
+        return products.filter { $0.normalizedName.contains(normalizedQuery) }
+    }
 }
 
 /// Monto estable de dos decimales para pruebas y accesibilidad, independiente del locale visible.
